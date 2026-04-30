@@ -1,5 +1,85 @@
-    {% extends 'base.html' %}
-   {% load static %}
-   {% block content %}
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<div class="text-center h-25" style="
+padding-top: 100px;
+padding-bottom: 100px;">
+    <h1 class="display-1 fw-bold" style="  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-style: italic;">Find Your Adventures</h1>
+    <p class="fs-3">Explore Different Varieties of Adventures with our Website.</p>
 
-    {% endblock %}
+
+    <div class="mt-5">
+        <button type="button" class="btn btn-success  btn-lg px-2 fs-1 me-3">Browse Adventures</button>
+        <button type="button" class="btn btn-success btn-lg px-2 fs-1 ms-3">Plan Your Next Trip</button>
+    </div>
+</div>
+
+
+<section>
+    <div class="text-center">
+        <h1 class="display-1 fw-bold" style="  font-family: 'Poppins', sans-serif;
+                font-weight: 800;
+                font-style: italic;">Popular Adventures</h1>
+    </div>
+    <div class="d-flex container">
+        <div class="w-25 px-3 text-center">
+            <h1 class="fw-bold fs-3" style="  font-family: 'Permanent Marker', cursive;
+            font-weight: 400;
+            font-style: normal;">Mountain Trekking</h1>
+            <img class="rounded-3" src="{% static 'images\mountain.jpg' %}" width="100%" alt="">
+        </div>
+        <div class="w-25 px-3 text-center">
+            <h1 class="fw-bold fs-3" style="  font-family: 'Permanent Marker', cursive;
+            font-weight: 400;
+            font-style: normal;">Kayaking Tours</h1>
+            <img class="rounded-3" src="{% static 'images\boat.jpg' %}" width="100%" alt="">
+        </div>
+        <div class="w-25 px-3 text-center">
+            <h1 class="fw-bold fs-3" style="  font-family: 'Permanent Marker', cursive;
+             font-weight: 400;
+             font-style: normal;">Forest Camping</h1>
+            <img class="rounded-3" src="{% static 'images\camping.jpg' %}" width="100%" alt="">
+        </div>
+        <div class="w-25 px-3 text-center">
+            <h1 class="fw-bold fs-3" style="  font-family: 'Permanent Marker', cursive;
+            font-weight: 400;
+            font-style: normal;">Desert Safari</h1>
+            <img class="rounded-3" src="{% static 'images\camel.jpg' %}" width="100%" alt="">
+        </div>
+    </div>
+</section>
+
+<section class="mt-5">
+    <div class="text-center">
+        <h1 class="display-1 fw-bold" style="  font-family: 'Poppins', sans-serif;
+                font-weight: 800;
+                font-style: italic;">Popular Adventures</h1>
+    </div>
+    <div class="d-flex gap-4 container">
+        <div class="w-50">
+            <img class="object-fit-cover rounded-3" src="{% static 'images\lone.jpg' %}" width="100%" alt="">
+            <h1 class="fs-1 fw-bold" style="  font-family: 'Poppins', sans-serif;
+                font-weight: 800;
+                font-style: italic;">Into The Wild: A solo Journey</h1>
+        </div>
+        <div class="w-50">
+            <img class="object-fit-cover rounded-3" src="{% static 'images\lone.jpg' %}" width="100%" alt="">
+            <h1 class="fs-1 fw-bold" style="  font-family: 'Poppins', sans-serif;
+                font-weight: 800;
+                font-style: italic;">Sunset Summit Hike</h1>
+        </div>
+    </div>
+</section>
+
+    <section class="text-center h-25" style="
+padding-top: 100px;
+padding-bottom: 100px;">
+        <h1 class="display-1 fw-bold" style="  font-family: 'Dancing Script', cursive;
+  font-optical-sizing: auto;
+  font-style: normal;">Live Life to the Fullest</h1>
+    </section>
+</div>
+
+{% endblock %}
